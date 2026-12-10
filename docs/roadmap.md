@@ -1,6 +1,6 @@
 # Roadmap
 
-This roadmap describes intended work. Items are plans, not completed achievements. Priorities may change after feedback and technical review.
+This roadmap describes intended work. Checked items are present in the repository; unchecked items remain planned. Priorities may change after feedback and technical review.
 
 ## Stage 1: Project foundation
 
@@ -20,9 +20,10 @@ This roadmap describes intended work. Items are plans, not completed achievement
 
 ## Stage 3: Safe prototype
 
-- [ ] Implement a minimal workflow using synthetic data only.
-- [ ] Add automated tests for expected state transitions.
-- [ ] Add input validation and basic security checks.
+- [x] Implement a minimal care-request and appointment workflow using synthetic data only.
+- [x] Add automated tests for expected state transitions.
+- [x] Add initial request validation and workflow state-transition checks.
+- [ ] Add broader security controls before any real-world data use.
 - [ ] Document setup, limitations, and known risks.
 - [ ] Review accessibility and low-bandwidth behavior.
 
