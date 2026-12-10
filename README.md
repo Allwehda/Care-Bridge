@@ -38,7 +38,7 @@ Clinical decision-making, diagnosis, prescribing, and emergency response are out
 | `docs/privacy-and-security.md` | Privacy, security, and safety principles |
 | `docs/roadmap.md` | Staged development plan |
 | `architecture/decisions/` | Architecture decision records |
-| `prototype/` | Future proof-of-concept implementations |
+| `prototype/backend/` | FastAPI care-request and appointment workflow prototype |
 | `tests/` | Future automated tests |
 
 ## Guiding principles
@@ -53,7 +53,7 @@ Clinical decision-making, diagnosis, prescribing, and emergency response are out
 
 ## Current status
 
-This repository currently contains the project foundation and initial design documents. The architecture is provisional. No production-ready software, clinical validation, partnerships, or deployment is being claimed.
+This repository contains the project foundation and a small FastAPI proof of concept for a synthetic care-request and appointment workflow. The prototype uses in-memory storage and has no authentication, persistent database, or clinical functionality. The architecture remains provisional. No production deployment, clinical validation, partnerships, or adoption is being claimed. See `prototype/backend/README.md` for setup and limitations.
 
 See the [roadmap](docs/roadmap.md) for planned milestones and [contributing guide](CONTRIBUTING.md) for ways to participate.
 
